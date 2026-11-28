@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:29:26.072Z",
+  "generated_at": "2026-11-28T20:32:32.124Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1481,6 +1481,19 @@
       "path": "math/0104-training-error-test-error-and-the-bayes-rate",
       "first_solved_at": "2026-11-28T20:29:25.080Z",
       "last_pushed_at": "2026-11-28T20:29:25.080Z"
+    },
+    "problem:86": {
+      "kind": "problem",
+      "id": "86",
+      "title": "Detect Overfitting or Underfitting",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/86",
+      "path": "problems/0086-detect-overfitting-or-underfitting",
+      "first_solved_at": "2026-11-28T20:32:31.370Z",
+      "last_pushed_at": "2026-11-28T20:32:31.370Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:36:37.206Z",
+  "generated_at": "2026-11-30T21:46:06.138Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1572,6 +1572,19 @@
       "last_pushed_at": "2026-11-30T21:36:35.487Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:2319": {
+      "kind": "problem",
+      "id": "2319",
+      "title": "First Look at a Table: Shape, Types, Missing Values and Unique Counts",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2319",
+      "path": "problems/2319-first-look-at-a-table-shape-types-missing-values-and-unique-counts",
+      "first_solved_at": "2026-11-30T21:46:05.272Z",
+      "last_pushed_at": "2026-11-30T21:46:05.272Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }

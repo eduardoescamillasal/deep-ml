@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:24:00.535Z",
+  "generated_at": "2026-11-30T21:36:37.206Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1559,6 +1559,19 @@
       "last_pushed_at": "2026-11-29T23:23:59.801Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:2236": {
+      "kind": "problem",
+      "id": "2236",
+      "title": "Coefficient of Variation per Group with Small-Sample Correction",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/2236",
+      "path": "problems/2236-coefficient-of-variation-per-group-with-small-sample-correction",
+      "first_solved_at": "2026-11-30T21:36:35.487Z",
+      "last_pushed_at": "2026-11-30T21:36:35.487Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }

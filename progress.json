@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:46:06.138Z",
+  "generated_at": "2026-11-30T21:46:51.355Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1582,7 +1582,7 @@
       "url": "https://www.deep-ml.com/problems/2319",
       "path": "problems/2319-first-look-at-a-table-shape-types-missing-values-and-unique-counts",
       "first_solved_at": "2026-11-30T21:46:05.272Z",
-      "last_pushed_at": "2026-11-30T21:46:05.272Z",
+      "last_pushed_at": "2026-11-30T21:46:50.583Z",
       "language": "python",
       "lines": 13
     }

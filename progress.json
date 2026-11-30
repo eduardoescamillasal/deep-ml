@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:02:52.628Z",
+  "generated_at": "2026-11-30T22:14:35.292Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1611,6 +1611,19 @@
       "last_pushed_at": "2026-11-30T22:02:51.418Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:1273": {
+      "kind": "problem",
+      "id": "1273",
+      "title": "Tensor Puzzle: Upper-Triangular Ones Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1273",
+      "path": "problems/1273-tensor-puzzle-upper-triangular-ones-matrix",
+      "first_solved_at": "2026-11-30T22:14:34.473Z",
+      "last_pushed_at": "2026-11-30T22:14:34.473Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }

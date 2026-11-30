@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**132** solved · 99 problems · 0 labs · 33 math · 0 intuition
+**133** solved · 99 problems · 0 labs · 34 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -123,6 +123,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Logarithmic Differentiation: The Derivative and Domain of x^x](https://www.deep-ml.com/math-problems/623) | easy | 2026-11-23 | [solution](math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-11-06 | [solution](math/0009-matrix-basics) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-11-09 | [solution](math/0030-ml-workflow-basics) |
+| [The Gamma Family: Exponential, Chi-Squared and Inverse-Gamma as Special Cases](https://www.deep-ml.com/math-problems/360) | easy | 2026-11-30 | [solution](math/0360-the-gamma-family-exponential-chi-squared-and-inverse-gamma-as-special-cases) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-11-06 | [solution](math/0007-vector-operations) |
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-11-08 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
 | [Condition Numbers: Why the Determinant Lies About Near-Singularity](https://www.deep-ml.com/math-problems/412) | medium | 2026-11-13 | [solution](math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity) |

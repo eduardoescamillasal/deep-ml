@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:07:25.440Z",
+  "generated_at": "2026-12-01T01:19:41.423Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1672,6 +1672,19 @@
       "path": "math/0359-change-of-variables-in-one-and-two-dimensions-the-jacobian-polar-coordinates-and-the-gaussian-normalizer",
       "first_solved_at": "2026-12-01T01:07:24.630Z",
       "last_pushed_at": "2026-12-01T01:07:24.630Z"
+    },
+    "problem:340": {
+      "kind": "problem",
+      "id": "340",
+      "title": "Exponential Distribution PDF and CDF",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/340",
+      "path": "problems/0340-exponential-distribution-pdf-and-cdf",
+      "first_solved_at": "2026-12-01T01:19:40.551Z",
+      "last_pushed_at": "2026-12-01T01:19:40.551Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }

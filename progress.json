@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:56:10.112Z",
+  "generated_at": "2026-12-02T18:38:29.543Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1711,6 +1711,17 @@
       "last_pushed_at": "2026-12-01T21:56:08.624Z",
       "language": "python",
       "lines": 43
+    },
+    "math:19": {
+      "kind": "math",
+      "id": "19",
+      "title": "Probability Fundamentals",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/19",
+      "path": "math/0019-probability-fundamentals",
+      "first_solved_at": "2026-12-02T18:38:28.963Z",
+      "last_pushed_at": "2026-12-02T18:38:28.963Z"
     }
   }
 }

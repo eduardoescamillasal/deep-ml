@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**138** solved · 102 problems · 0 labs · 36 math · 0 intuition
+**139** solved · 102 problems · 0 labs · 37 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -131,6 +131,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-11-06 | [solution](math/0007-vector-operations) |
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-11-08 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
 | [Change of Variables in One and Two Dimensions: the Jacobian, Polar Coordinates and the Gaussian Normalizer](https://www.deep-ml.com/math-problems/359) | medium | 2026-12-01 | [solution](math/0359-change-of-variables-in-one-and-two-dimensions-the-jacobian-polar-coordinates-and-the-gaussian-normalizer) |
+| [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-02 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Condition Numbers: Why the Determinant Lies About Near-Singularity](https://www.deep-ml.com/math-problems/412) | medium | 2026-11-13 | [solution](math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity) |
 | [Gram–Schmidt and Orthonormal Bases](https://www.deep-ml.com/math-problems/47) | medium | 2026-11-23 | [solution](math/0047-gram-schmidt-and-orthonormal-bases) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-11-10 | [solution](math/0024-information-theory-entropy) |

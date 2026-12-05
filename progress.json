@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:07:08.386Z",
+  "generated_at": "2026-12-05T21:10:41.381Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1744,6 +1744,19 @@
       "path": "math/0566-sampling-and-aliasing-why-you-blur-before-you-downsample",
       "first_solved_at": "2026-12-05T21:07:07.710Z",
       "last_pushed_at": "2026-12-05T21:07:07.710Z"
+    },
+    "intuition:stacking-straight-lines": {
+      "kind": "intuition",
+      "id": "stacking-straight-lines",
+      "title": "Stacking straight lines",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/stacking-straight-lines",
+      "path": "intuition/stacking-straight-lines-stacking-straight-lines",
+      "first_solved_at": "2026-12-05T21:10:40.707Z",
+      "last_pushed_at": "2026-12-05T21:10:40.707Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
